@@ -1,0 +1,262 @@
+@import "tailwindcss";
+
+/* Semantic light-mode tokens. The site ships a single, light appearance —
+   there is no dark theme, so these are the canonical surface/text/border
+   colours rather than a set of variables that flip with the OS preference. */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  /* Surfaces */
+  --color-page: var(--surface-page);
+  --color-subtle: var(--surface-subtle);
+  --color-muted: var(--surface-muted);
+  --color-brand-soft: var(--surface-brand);
+  --color-brand-soft-strong: var(--surface-brand-strong);
+
+  /* Borders */
+  --color-line: var(--border-subtle);
+  --color-line-strong: var(--border-strong);
+
+  /* Text */
+  --color-strong: var(--text-strong);
+  --color-body: var(--text-body);
+  --color-muted-text: var(--text-muted);
+  --color-faint: var(--text-faint);
+  --color-brand-text: var(--text-brand);
+
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-jakarta);
+  --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas,
+    monospace;
+}
+
+/* Digi Parikshak primary palette — anchored on rgb(36, 106, 244) = #246AF4.
+   Generated with scripts/generate-primary-palette.mjs (OKLCH ramp, WCAG AA).
+   `static` keeps every step emitted as a CSS variable even when no component
+   currently references it — the full scale is part of the design system. */
+@theme static {
+  --color-primary-50: #f1f5fe;
+  --color-primary-100: #dee9fc;
+  --color-primary-200: #c5d9fc;
+  --color-primary-300: #a0c1fe;
+  --color-primary-400: #6d9ffc;
+  --color-primary-500: #4280f8;
+  --color-primary-600: #246af4;
+  --color-primary-700: #0850d7;
+  --color-primary-800: #0d43ad;
+  --color-primary-900: #173d86;
+  --color-primary-950: #122751;
+
+  /* Status palettes — semantic aliases so components never hard-code
+     red/emerald/amber steps. */
+  --color-danger-50: #fef2f2;
+  --color-danger-100: #fee2e2;
+  --color-danger-200: #fecaca;
+  --color-danger-300: #fca5a5;
+  --color-danger-600: #dc2626;
+  --color-danger-700: #b91c1c;
+  --color-danger-800: #991b1b;
+  --color-success-50: #ecfdf5;
+  --color-success-100: #d1fae5;
+  --color-success-200: #a7f3d0;
+  --color-success-400: #34d399;
+  --color-success-500: #10b981;
+  --color-success-600: #059669;
+  --color-success-700: #047857;
+  --color-warn-50: #fffbeb;
+  --color-warn-200: #fde68a;
+  --color-warn-400: #fbbf24;
+  --color-warn-700: #b45309;
+
+  --animate-marquee: marquee 40s linear infinite;
+  --animate-shimmer: shimmer 2.5s linear infinite;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes shimmer {
+  from {
+    transform: translateX(-120%);
+  }
+  to {
+    transform: translateX(220%);
+  }
+}
+
+:root {
+  color-scheme: light;
+
+  --background: #ffffff;
+  --foreground: #0f172a;
+  --header-offset: 6rem;
+
+  /* Surfaces — light mode only */
+  --surface-page: #ffffff;
+  --surface-subtle: #f8fafc;
+  --surface-muted: #f1f5f9;
+  --surface-brand: #f1f5fe;
+  --surface-brand-strong: #dee9fc;
+
+  /* Borders */
+  --border-subtle: #e2e8f0;
+  --border-strong: #cbd5e1;
+
+  /* Text */
+  --text-strong: #0f172a;
+  --text-body: #475569;
+  --text-muted: #64748b;
+  --text-faint: #94a3b8;
+  --text-brand: #246af4;
+}
+
+html {
+  scroll-behavior: smooth;
+  /* Keeps anchored sections from landing underneath the sticky header. */
+  scroll-padding-top: var(--header-offset);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  text-rendering: optimizeLegibility;
+}
+
+section[id],
+main[id] {
+  scroll-margin-top: var(--header-offset);
+}
+
+@layer base {
+  body {
+    font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+    /* Inter's signature glyph refinements (single-storey a, disambiguated l). */
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    font-optical-sizing: auto;
+  }
+
+  /* Display type: Plus Jakarta Sans, tightened for large sizes. */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-jakarta), var(--font-inter), system-ui, sans-serif;
+    letter-spacing: -0.022em;
+    text-wrap: balance;
+  }
+
+  h1 {
+    letter-spacing: -0.032em;
+  }
+
+  ::selection {
+    background-color: var(--color-primary-600);
+    color: #ffffff;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-primary-600);
+    outline-offset: 2px;
+  }
+
+  /* Premium scrollbar — light mode only */
+  ::-webkit-scrollbar {
+    width: 11px;
+    height: 11px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--surface-muted);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--border-strong);
+    border: 2px solid var(--surface-muted);
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--text-faint);
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   LIGHT MODE ONLY
+   The site has a single light appearance. `color-scheme: light` on :root
+   already stops the browser rendering native widgets (scrollbars, date
+   pickers, selects, autofill) in dark chrome, but a visitor whose OS is set
+   to dark would otherwise get UA-injected background/text colours. Re-state
+   the tokens here so nothing inverts.
+   --------------------------------------------------------------------------- */
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: light;
+
+    --background: #ffffff;
+    --foreground: #0f172a;
+    --surface-page: #ffffff;
+    --surface-subtle: #f8fafc;
+    --surface-muted: #f1f5f9;
+    --surface-brand: #f1f5fe;
+    --surface-brand-strong: #dee9fc;
+    --border-subtle: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --text-strong: #0f172a;
+    --text-body: #475569;
+    --text-muted: #64748b;
+    --text-faint: #94a3b8;
+    --text-brand: #246af4;
+  }
+
+  body {
+    background: #ffffff;
+    color: #0f172a;
+  }
+
+  /* Neutralise dark-mode autofill / autocomplete tinting on form controls. */
+  input,
+  textarea,
+  select {
+    color-scheme: light;
+    --light-dark-autofill: #ffffff;
+  }
+  input:-webkit-autofill,
+  input:-webkit-autofill:hover,
+  input:-webkit-autofill:focus,
+  textarea:-webkit-autofill,
+  select:-webkit-autofill {
+    -webkit-text-fill-color: #0f172a;
+    -webkit-box-shadow: 0 0 0 1000px #ffffff inset;
+    caret-color: #0f172a;
+  }
+}
+
+/* Respect the user's motion preferences site-wide. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  /* Motion components inline `opacity: 0` / transforms for their hidden
+     state — under reduced motion that state must never stick, so force
+     the final visible state here (inline styles lose to !important). */
+  *,
+  *::before,
+  *::after {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

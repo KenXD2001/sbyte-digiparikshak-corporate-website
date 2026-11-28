@@ -1,0 +1,328 @@
+{
+  "cta": {
+    "label": "Request Demo",
+    "href": "/request-demo",
+    "title": "Request a Demo",
+    "description": "See the Digi Parikshak platform in action — pick a time and our examination specialists will walk you through the modules that matter to your organisation."
+  },
+  "menus": [
+    {
+      "label": "Solutions",
+      "href": "/solutions",
+      "page": {
+        "title": "Solutions",
+        "description": "End-to-end examination management across every delivery mode and every stage of the examination lifecycle."
+      },
+      "columns": [
+        {
+          "heading": "Examination Delivery",
+          "links": [
+            {
+              "label": "Online Exams",
+              "description": "Secure, proctored examinations delivered over the web at any scale.",
+              "href": "/solutions/online-exams",
+              "icon": "monitor"
+            },
+            {
+              "label": "Offline Exams",
+              "description": "Centre-based paper exams with secure handling and OMR evaluation.",
+              "href": "/solutions/offline-exams",
+              "icon": "building-2"
+            },
+            {
+              "label": "Hybrid Exams",
+              "description": "Hybrid test formats that blend online delivery with supervised centres.",
+              "href": "/solutions/hybrid-exams",
+              "icon": "git-merge"
+            }
+          ]
+        },
+        {
+          "heading": "Examination Lifecycle",
+          "links": [
+            {
+              "label": "Pre-Examination",
+              "description": "Registration, eligibility checks, scheduling and admit card generation.",
+              "href": "/solutions/pre-examination",
+              "icon": "clipboard-list"
+            },
+            {
+              "label": "During Examination",
+              "description": "Live delivery, remote proctoring and real-time security monitoring.",
+              "href": "/solutions/during-examination",
+              "icon": "shield-check"
+            },
+            {
+              "label": "Post-Examination",
+              "description": "Evaluation, normalisation, result publication and reporting.",
+              "href": "/solutions/post-examination",
+              "icon": "file-check"
+            },
+            {
+              "label": "Ancillary Services",
+              "description": "Support services that keep every examination running smoothly.",
+              "href": "/solutions/ancillary-services",
+              "icon": "sparkles"
+            }
+          ]
+        }
+      ],
+      "feature": {
+        "eyebrow": "Not sure where to start?",
+        "title": "Map your exam in one call",
+        "description": "Share your candidate volume, sectors and timelines — our team will recommend the right delivery and security model.",
+        "href": "/company/contact",
+        "ctaLabel": "Talk to an expert"
+      }
+    },
+    {
+      "label": "Products",
+      "href": "/products",
+      "page": {
+        "title": "Products",
+        "description": "The Digi suite — purpose-built modules that cover every layer of secure digital assessment."
+      },
+      "columns": [
+        {
+          "heading": "Digi Suite",
+          "links": [
+            {
+              "label": "Digi OMR",
+              "description": "Optical mark recognition for fast, accurate and auditable paper evaluation.",
+              "href": "/products/digi-omr",
+              "icon": "scan-line"
+            },
+            {
+              "label": "Digi Verse",
+              "description": "A virtual assessment environment built for remote learners and distributed centres.",
+              "href": "/products/digi-verse",
+              "icon": "graduation-cap"
+            },
+            {
+              "label": "Digi OSM",
+              "description": "Secure monitoring that keeps a live watch over every online and offline test centre.",
+              "href": "/products/digi-osm",
+              "icon": "monitor-check"
+            },
+            {
+              "label": "Dashboard",
+              "description": "One live operational view of every exam, centre and candidate.",
+              "href": "/products/dashboard",
+              "icon": "layout-dashboard"
+            }
+          ]
+        },
+        {
+          "heading": "Intelligence & Security",
+          "links": [
+            {
+              "label": "AI Question Creation",
+              "description": "Create, tag and review question banks faster with AI assistance.",
+              "href": "/products/ai-question-creation",
+              "icon": "sparkles"
+            },
+            {
+              "label": "Biometric Verification",
+              "description": "Face, fingerprint and identity checks before and during every test.",
+              "href": "/products/biometric-verification",
+              "icon": "fingerprint"
+            }
+          ]
+        }
+      ],
+      "feature": {
+        "eyebrow": "Digi Dashboard",
+        "title": "Run every exam from one screen",
+        "description": "Track registrations, live centres, candidate status and result processing in real time.",
+        "href": "/products/dashboard",
+        "ctaLabel": "Explore the platform"
+      }
+    },
+    {
+      "label": "Sectors",
+      "href": "/sectors",
+      "page": {
+        "title": "Sectors We Serve",
+        "description": "Purpose-built examination programmes for education, hiring, workforce development and licensing bodies."
+      },
+      "columns": [
+        {
+          "heading": "Education",
+          "links": [
+            {
+              "label": "Schools",
+              "description": "Board and competitive examinations for school networks.",
+              "href": "/sectors/schools",
+              "icon": "school"
+            },
+            {
+              "label": "Colleges & Universities",
+              "description": "Entrance, semester and competitive exams across campuses.",
+              "href": "/sectors/colleges-universities",
+              "icon": "landmark"
+            },
+            {
+              "label": "Coaching & Training Institutes",
+              "description": "High-volume test series, mock exams and performance analytics.",
+              "href": "/sectors/coaching-training-institutes",
+              "icon": "graduation-cap"
+            }
+          ]
+        },
+        {
+          "heading": "Workforce & Enterprise",
+          "links": [
+            {
+              "label": "Recruitment & Campus Hiring",
+              "description": "Structured assessment for hiring and campus placement drives.",
+              "href": "/sectors/recruitment-campus-hiring",
+              "icon": "briefcase-business"
+            },
+            {
+              "label": "Employee Training & Certification",
+              "description": "Internal training modules and certification programmes.",
+              "href": "/sectors/employee-training-certification",
+              "icon": "badge-check"
+            },
+            {
+              "label": "Skill & Licensing Assessment",
+              "description": "Competency and licensing exams that certify real capability.",
+              "href": "/sectors/skill-licensing-assessment",
+              "icon": "target"
+            }
+          ]
+        }
+      ],
+      "feature": {
+        "eyebrow": "Regional expertise",
+        "title": "Infrastructure that fits your region",
+        "description": "From metro campuses to remote centres, we design around the connectivity realities of each region.",
+        "href": "/company/case-studies",
+        "ctaLabel": "See our work"
+      }
+    },
+    {
+      "label": "Company",
+      "href": "/company",
+      "page": {
+        "title": "Company",
+        "description": "Get to know Digi Parikshak — our story, our leadership and the resources we share."
+      },
+      "columns": [
+        {
+          "heading": "About",
+          "links": [
+            {
+              "label": "About Digi Parikshak",
+              "description": "Who we are and what we stand for.",
+              "href": "/company/about",
+              "icon": "info"
+            },
+            {
+              "label": "Mission & Vision",
+              "description": "The commitments that shape every examination we run.",
+              "href": "/company/mission-vision",
+              "icon": "target"
+            },
+            {
+              "label": "Leadership Team",
+              "description": "The people behind the platform.",
+              "href": "/company/leadership",
+              "icon": "users"
+            },
+            {
+              "label": "Careers",
+              "description": "Build the future of digital assessment with us.",
+              "href": "/company/careers",
+              "icon": "rocket"
+            }
+          ]
+        },
+        {
+          "heading": "Resources",
+          "links": [
+            {
+              "label": "Case Studies",
+              "description": "How we delivered for organisations like yours.",
+              "href": "/company/case-studies",
+              "icon": "folder-kanban"
+            },
+            {
+              "label": "Blog",
+              "description": "Insights on assessment, security and scale.",
+              "href": "/company/blog",
+              "icon": "newspaper"
+            },
+            {
+              "label": "FAQs",
+              "description": "Answers to the questions we hear most.",
+              "href": "/company/faqs",
+              "icon": "circle-help"
+            },
+            {
+              "label": "Contact Us",
+              "description": "Talk to our examination specialists.",
+              "href": "/company/contact",
+              "icon": "map-pin"
+            },
+            {
+              "label": "Client Onboarding Form",
+              "description": "Already decided? Start the onboarding process directly.",
+              "href": "/onboarding",
+              "icon": "clipboard-signature"
+            }
+          ]
+        }
+      ],
+      "feature": {
+        "eyebrow": "Careers",
+        "title": "Build digital assessment with us",
+        "description": "We are hiring across engineering, assessment design and examination operations.",
+        "href": "/company/careers",
+        "ctaLabel": "View open roles"
+      }
+    }
+  ],
+  "footer": {
+    "Solutions": [
+      { "label": "Online Exams", "href": "/solutions/online-exams" },
+      { "label": "Offline Exams", "href": "/solutions/offline-exams" },
+      { "label": "Hybrid Exams", "href": "/solutions/hybrid-exams" },
+      { "label": "Pre-Examination", "href": "/solutions/pre-examination" },
+      { "label": "During Examination", "href": "/solutions/during-examination" },
+      { "label": "Post-Examination", "href": "/solutions/post-examination" },
+      { "label": "Ancillary Services", "href": "/solutions/ancillary-services" }
+    ],
+    "Products": [
+      { "label": "Digi OMR", "href": "/products/digi-omr" },
+      { "label": "Digi Verse", "href": "/products/digi-verse" },
+      { "label": "Digi OSM", "href": "/products/digi-osm" },
+      { "label": "Dashboard", "href": "/products/dashboard" },
+      { "label": "AI Question Creation", "href": "/products/ai-question-creation" },
+      { "label": "Biometric Verification", "href": "/products/biometric-verification" }
+    ],
+    "Sectors": [
+      { "label": "Schools", "href": "/sectors/schools" },
+      { "label": "Colleges & Universities", "href": "/sectors/colleges-universities" },
+      { "label": "Coaching & Training Institutes", "href": "/sectors/coaching-training-institutes" },
+      { "label": "Recruitment & Campus Hiring", "href": "/sectors/recruitment-campus-hiring" },
+      { "label": "Employee Training & Certification", "href": "/sectors/employee-training-certification" },
+      { "label": "Skill & Licensing Assessment", "href": "/sectors/skill-licensing-assessment" }
+    ],
+    "Company": [
+      { "label": "About Digi Parikshak", "href": "/company/about" },
+      { "label": "Mission & Vision", "href": "/company/mission-vision" },
+      { "label": "Leadership Team", "href": "/company/leadership" },
+      { "label": "Careers", "href": "/company/careers" },
+      { "label": "Case Studies", "href": "/company/case-studies" },
+      { "label": "Blog", "href": "/company/blog" },
+      { "label": "FAQs", "href": "/company/faqs" },
+      { "label": "Contact Us", "href": "/company/contact" }
+    ]
+  },
+  "legal": [
+    { "label": "Privacy Policy", "href": "/legal/privacy" },
+    { "label": "Terms of Service", "href": "/legal/terms" },
+    { "label": "Accessibility Statement", "href": "/legal/accessibility" }
+  ]
+}
